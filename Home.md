@@ -2,3 +2,11 @@
 Archypelago is an open source initiative to identify or develop stakeholder centric approaches that make enterprise architecture more accessible and more successful.
 - [About Archypelago!](https://github.com/Open-Archypelago/Archypelago/wiki/About-Archypelago!)
 
+
+Archypelago defines 
+
+- [building blocks](https://github.com/Open-Archypelago/Archypelago/wiki/Building-Blocks)
+    - reusable components that can be used in multiple contexts
+- [propositions](https://github.com/Open-Archypelago/Archypelago/wiki/Propositions)
+    - collections of building blocks used to deliver a process
+
