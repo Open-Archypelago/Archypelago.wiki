@@ -7,6 +7,8 @@ Archypelago defines
     - reusable components that can be used in multiple contexts
 - [propositions](https://github.com/Open-Archypelago/Archypelago/wiki/Propositions)
     - collections of building blocks used to deliver a process
+- [resources](https://github.com/Open-Archypelago/Archypelago/wiki/Resources)
+    - a set of links to external resources that may help enterprise architects take a more people centric approach 
 
 
 [About Archypelago!](https://github.com/Open-Archypelago/Archypelago/wiki/About-Archypelago!)
