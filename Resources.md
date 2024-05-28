@@ -22,6 +22,10 @@ Archypelago identifies resources that may be useful to enterprise architects who
 
 [Intersection Group](https://intersection.group)
 
+### Modelling
+
+[The Noun Project](https://thenounproject.com)
+
 ---
 
 _Note: Archypelago does not endorse these resources._
