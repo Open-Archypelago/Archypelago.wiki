@@ -1,6 +1,6 @@
 # Useful resources for Enterprise Architects
 
-Archypelago identifies resources that may be useful to enterprise architects. 
+Archypelago identifies resources that may be useful to enterprise architects who wish to take a more people centric approach. 
 
 ### Design Thinking
 
@@ -15,6 +15,10 @@ Archypelago identifies resources that may be useful to enterprise architects.
 ### Creating Strategy
 
 [Alex M H Smith's Basic Arts](https://basicarts.org)
+
+### Enterprise Design
+
+[Intersection Group](https://intersection.group)
 
 ---
 
