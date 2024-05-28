@@ -16,6 +16,8 @@ Archypelago identifies resources that may be useful to enterprise architects who
 
 [Alex M H Smith's Basic Arts](https://basicarts.org)
 
+[Strategyzer Knowledge Library](https://www.strategyzer.com/library)
+
 ### Enterprise Design
 
 [Intersection Group](https://intersection.group)
