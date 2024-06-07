@@ -1,5 +1,5 @@
 # Welcome to the Archypelago wiki!
-Archypelago is an open source initiative to identify or develop stakeholder centric approaches that make enterprise architecture more accessible and more successful.
+Archypelago is an open source initiative to identify and develop stakeholder centric approaches that make enterprise architecture more accessible and more successful.
 
 Archypelago defines 
 
