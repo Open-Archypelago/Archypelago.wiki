@@ -12,4 +12,4 @@ Building Blocks are granular components that can be used in multiple contexts.
 
 [Route to Value Definition](https://github.com/Open-Archypelago/Archypelago/tree/main/building-blocks/route-to-value) - a workshop session to define an outline feasible route to delivering success
 
-[Stakeholder Motivations](https://github.com/Open-Archypelago/Archypelago/tree/main/building-blocks/stakeholders) - a workshop session to define an outline feasible route to delivering success
+[Stakeholder Motivations](https://github.com/Open-Archypelago/Archypelago/tree/main/building-blocks/stakeholders) - a workshop session to identify key stakeholder motivations to support a proposal
