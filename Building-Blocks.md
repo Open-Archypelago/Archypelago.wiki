@@ -8,4 +8,6 @@ Building Blocks are granular components that can be used in multiple contexts.
 
 [Problem / Opportunity Statement](https://github.com/Open-Archypelago/Archypelago/tree/main/building-blocks/problem-statement) - a workshop session to define the problem that we are wish to solve
 
-[Definition of Success Statement](https://github.com/Open-Archypelago/Archypelago/tree/main/building-blocks/what-good-looks-like) - a workshop session to define the problem that we are wish to solve
+[Definition of Success Statement](https://github.com/Open-Archypelago/Archypelago/tree/main/building-blocks/what-good-looks-like) - a workshop session to define what success will look like
+
+[Route to Value Definition](https://github.com/Open-Archypelago/Archypelago/tree/main/building-blocks/route-to-value) - a workshop session to define an outline feasible route to delivering success
