@@ -1,4 +1,3 @@
-# Lifecycles
 The propositions and building blocks may be linked together and form a lifecycle.
 
 ## An Example Iterative Architecture Lifecycle
